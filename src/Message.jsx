@@ -1,8 +1,8 @@
-export default function Message(props){
+export default function Message({message, underline}){
     const messageStyle = {
         textDecoration: "underline"
     }
     return (
-        <div style={props.underline ? messageStyle : {}}>{props.message}</div>
+        <div style={underline ? messageStyle : {}}>{message}</div>
     )
 }
